@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>PlasticBottle-136-_jpg.rf.917b271327c26228f0bd30a4abbb41e9.jpg</filename>
+	<path>PlasticBottle-136-_jpg.rf.917b271327c26228f0bd30a4abbb41e9.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Plastic Bottle</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>79</xmin>
+			<xmax>614</xmax>
+			<ymin>171</ymin>
+			<ymax>445</ymax>
+		</bndbox>
+	</object>
+</annotation>

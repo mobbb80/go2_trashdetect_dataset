@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_8494_JPG.rf.23f01f7b72d418c590f80c7541f2272e.jpg</filename>
+	<path>IMG_8494_JPG.rf.23f01f7b72d418c590f80c7541f2272e.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Paper Cup</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>250</xmin>
+			<xmax>456</xmax>
+			<ymin>235</ymin>
+			<ymax>479</ymax>
+		</bndbox>
+	</object>
+</annotation>

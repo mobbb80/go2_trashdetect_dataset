@@ -1,0 +1,53 @@
+<annotation>
+	<folder />
+	<filename>trash-143-_png.rf.caaff445ee0c1b57ef8f61e3c3d78fba.jpg</filename>
+	<path>trash-143-_png.rf.caaff445ee0c1b57ef8f61e3c3d78fba.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Glass Bottle</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>293</xmin>
+			<xmax>317</xmax>
+			<ymin>431</ymin>
+			<ymax>498</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Glass Bottle</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>231</xmin>
+			<xmax>252</xmax>
+			<ymin>552</ymin>
+			<ymax>580</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Glass Bottle</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>172</xmin>
+			<xmax>190</xmax>
+			<ymin>486</ymin>
+			<ymax>535</ymax>
+		</bndbox>
+	</object>
+</annotation>

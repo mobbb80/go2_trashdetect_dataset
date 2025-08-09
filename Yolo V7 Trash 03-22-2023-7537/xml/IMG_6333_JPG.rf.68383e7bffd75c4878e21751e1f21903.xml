@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_6333_JPG.rf.68383e7bffd75c4878e21751e1f21903.jpg</filename>
+	<path>IMG_6333_JPG.rf.68383e7bffd75c4878e21751e1f21903.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Plastic Wrapper</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>342</xmin>
+			<xmax>427</xmax>
+			<ymin>379</ymin>
+			<ymax>477</ymax>
+		</bndbox>
+	</object>
+</annotation>

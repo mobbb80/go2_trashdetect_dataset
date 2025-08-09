@@ -1,0 +1,40 @@
+<annotation>
+	<folder />
+	<filename>trash-10-_png.rf.4bb0702e16d7a2eb9b57689f9d049a33.jpg</filename>
+	<path>trash-10-_png.rf.4bb0702e16d7a2eb9b57689f9d049a33.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Peel</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>417</xmin>
+			<xmax>432</xmax>
+			<ymin>440</ymin>
+			<ymax>454</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Peel</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>404</xmin>
+			<xmax>414</xmax>
+			<ymin>409</ymin>
+			<ymax>421</ymax>
+		</bndbox>
+	</object>
+</annotation>

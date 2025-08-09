@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_9371_JPG.rf.28772eed1ea43526e96054439c204ecb.jpg</filename>
+	<path>IMG_9371_JPG.rf.28772eed1ea43526e96054439c204ecb.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Styrofoam</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>139</xmin>
+			<xmax>484</xmax>
+			<ymin>249</ymin>
+			<ymax>560</ymax>
+		</bndbox>
+	</object>
+</annotation>

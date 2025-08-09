@@ -1,0 +1,62 @@
+<annotation>
+	<folder>images</folder>
+	<filename>020_JPG.rf.16cf39bee12330b3c7d2922cfc1d329f.jpg</filename>
+	<path>D:\Dataset\All\Trash\RoadTrash\Yolo V7 Trash 03-22-2023\images\020_JPG.rf.16cf39bee12330b3c7d2922cfc1d329f.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Face Mask</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>278</xmin>
+			<ymin>185</ymin>
+			<xmax>387</xmax>
+			<ymax>262</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Face Mask</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>124</xmin>
+			<ymin>310</ymin>
+			<xmax>191</xmax>
+			<ymax>394</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Face Mask</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>131</xmin>
+			<ymin>476</ymin>
+			<xmax>184</xmax>
+			<ymax>580</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Plastic Bottle</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>290</xmin>
+			<ymin>524</ymin>
+			<xmax>338</xmax>
+			<ymax>640</ymax>
+		</bndbox>
+	</object>
+</annotation>

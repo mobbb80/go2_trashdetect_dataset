@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>trash-328-_JPG.rf.923ce7870d79acfe88a7d2131d5a6a87.jpg</filename>
+	<path>trash-328-_JPG.rf.923ce7870d79acfe88a7d2131d5a6a87.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Pile of Leaves</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>180</xmin>
+			<xmax>558</xmax>
+			<ymin>227</ymin>
+			<ymax>516</ymax>
+		</bndbox>
+	</object>
+</annotation>

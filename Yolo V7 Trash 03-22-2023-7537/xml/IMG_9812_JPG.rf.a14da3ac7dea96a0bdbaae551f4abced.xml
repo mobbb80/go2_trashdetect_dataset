@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_9812_JPG.rf.a14da3ac7dea96a0bdbaae551f4abced.jpg</filename>
+	<path>IMG_9812_JPG.rf.a14da3ac7dea96a0bdbaae551f4abced.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Cans</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>267</xmin>
+			<xmax>313</xmax>
+			<ymin>236</ymin>
+			<ymax>306</ymax>
+		</bndbox>
+	</object>
+</annotation>

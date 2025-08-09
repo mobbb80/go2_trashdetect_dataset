@@ -1,0 +1,40 @@
+<annotation>
+	<folder />
+	<filename>trash-66-_png.rf.5efa959731d1c0be1a281787663ed041.jpg</filename>
+	<path>trash-66-_png.rf.5efa959731d1c0be1a281787663ed041.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>PaperBag</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>249</xmin>
+			<xmax>479</xmax>
+			<ymin>102</ymin>
+			<ymax>227</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>PaperBag</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>4</xmin>
+			<xmax>198</xmax>
+			<ymin>263</ymin>
+			<ymax>443</ymax>
+		</bndbox>
+	</object>
+</annotation>

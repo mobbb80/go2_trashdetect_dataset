@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>FaceMask-135-_JPG.rf.79e4fe8cea5104d829446b91dd4065f8.jpg</filename>
+	<path>FaceMask-135-_JPG.rf.79e4fe8cea5104d829446b91dd4065f8.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Face Mask</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>311</xmin>
+			<xmax>358</xmax>
+			<ymin>371</ymin>
+			<ymax>428</ymax>
+		</bndbox>
+	</object>
+</annotation>

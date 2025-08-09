@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_7145_JPG.rf.ee80bb8e579fbcb6c3d2cf3c346e7f19.jpg</filename>
+	<path>IMG_7145_JPG.rf.ee80bb8e579fbcb6c3d2cf3c346e7f19.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Plastic Bag</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>199</xmin>
+			<xmax>342</xmax>
+			<ymin>226</ymin>
+			<ymax>329</ymax>
+		</bndbox>
+	</object>
+</annotation>

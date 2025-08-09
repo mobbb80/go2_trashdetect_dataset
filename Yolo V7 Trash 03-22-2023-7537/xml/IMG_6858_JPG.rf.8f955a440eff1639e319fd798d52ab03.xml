@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_6858_JPG.rf.8f955a440eff1639e319fd798d52ab03.jpg</filename>
+	<path>IMG_6858_JPG.rf.8f955a440eff1639e319fd798d52ab03.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Cardboard</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>166</xmin>
+			<xmax>404</xmax>
+			<ymin>233</ymin>
+			<ymax>387</ymax>
+		</bndbox>
+	</object>
+</annotation>

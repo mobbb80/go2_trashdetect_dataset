@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_6727_JPG.rf.2edcc5f00553990f385886f9a98d3900.jpg</filename>
+	<path>IMG_6727_JPG.rf.2edcc5f00553990f385886f9a98d3900.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Plastic Cup</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>304</xmin>
+			<xmax>324</xmax>
+			<ymin>309</ymin>
+			<ymax>331</ymax>
+		</bndbox>
+	</object>
+</annotation>

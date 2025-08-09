@@ -1,0 +1,40 @@
+<annotation>
+	<folder />
+	<filename>trash-161-_png.rf.d300f6d799422848d0de4397aaedc05e.jpg</filename>
+	<path>trash-161-_png.rf.d300f6d799422848d0de4397aaedc05e.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Paper Cup</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>215</xmin>
+			<xmax>223</xmax>
+			<ymin>516</ymin>
+			<ymax>524</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Paper Cup</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>164</xmin>
+			<xmax>171</xmax>
+			<ymin>541</ymin>
+			<ymax>550</ymax>
+		</bndbox>
+	</object>
+</annotation>

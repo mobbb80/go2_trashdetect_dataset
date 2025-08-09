@@ -1,0 +1,40 @@
+<annotation>
+	<folder />
+	<filename>trash-127-_JPG.rf.a23ee748b7f3eb04a3acdb69aeb97847.jpg</filename>
+	<path>trash-127-_JPG.rf.a23ee748b7f3eb04a3acdb69aeb97847.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Rags</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>198</xmin>
+			<xmax>313</xmax>
+			<ymin>272</ymin>
+			<ymax>448</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Rags</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>345</xmin>
+			<xmax>485</xmax>
+			<ymin>140</ymin>
+			<ymax>386</ymax>
+		</bndbox>
+	</object>
+</annotation>

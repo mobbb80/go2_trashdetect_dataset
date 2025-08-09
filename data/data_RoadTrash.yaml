@@ -1,0 +1,6 @@
+train: /root/autodl-tmp/yolov8/ultralytics-main/data/images/train
+val: /root/autodl-tmp/yolov8/ultralytics-main/data/images/val
+test: /root/autodl-tmp/yolov8/ultralytics-main/data/images/test
+
+nc: 11
+names: ['Bottle','Mask','Bud','Leaves','Wrapper','Peel','Bag','Cup','Can','Board','PlasticBag']

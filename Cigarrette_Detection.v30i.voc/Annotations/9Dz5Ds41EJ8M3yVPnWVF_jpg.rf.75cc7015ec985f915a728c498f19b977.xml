@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>9Dz5Ds41EJ8M3yVPnWVF_jpg.rf.75cc7015ec985f915a728c498f19b977.jpg</filename>
+	<path>9Dz5Ds41EJ8M3yVPnWVF_jpg.rf.75cc7015ec985f915a728c498f19b977.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>2048</width>
+		<height>1152</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Bud</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>1043</xmin>
+			<xmax>1186</xmax>
+			<ymin>387</ymin>
+			<ymax>575</ymax>
+		</bndbox>
+	</object>
+</annotation>

@@ -1,0 +1,38 @@
+<annotation>
+	<folder>images</folder>
+	<filename>IMG_9035_JPG.rf.baf4cd23c1f7b5704e69f38509791eeb.jpg</filename>
+	<path>D:\Dataset\All\Trash\RoadTrash\Yolo V7 Trash 03-22-2023\images\IMG_9035_JPG.rf.baf4cd23c1f7b5704e69f38509791eeb.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>PaperBag</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>158</xmin>
+			<ymin>373</ymin>
+			<xmax>426</xmax>
+			<ymax>640</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>PaperBag</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>228</xmin>
+			<ymin>16</ymin>
+			<xmax>444</xmax>
+			<ymax>201</ymax>
+		</bndbox>
+	</object>
+</annotation>

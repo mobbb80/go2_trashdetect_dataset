@@ -1,0 +1,40 @@
+<annotation>
+	<folder />
+	<filename>trash-8-_png.rf.3a46796eb68c83a7273a2496e1e70c16.jpg</filename>
+	<path>trash-8-_png.rf.3a46796eb68c83a7273a2496e1e70c16.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Cardboard</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>280</xmin>
+			<xmax>462</xmax>
+			<ymin>1</ymin>
+			<ymax>171</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Cardboard</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>297</xmin>
+			<xmax>432</xmax>
+			<ymin>515</ymin>
+			<ymax>628</ymax>
+		</bndbox>
+	</object>
+</annotation>

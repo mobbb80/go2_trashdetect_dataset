@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_8968_JPG.rf.f527e1e637a355e51f6f04538d19b64f.jpg</filename>
+	<path>IMG_8968_JPG.rf.f527e1e637a355e51f6f04538d19b64f.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Tetra Pack</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>236</xmin>
+			<xmax>353</xmax>
+			<ymin>224</ymin>
+			<ymax>359</ymax>
+		</bndbox>
+	</object>
+</annotation>

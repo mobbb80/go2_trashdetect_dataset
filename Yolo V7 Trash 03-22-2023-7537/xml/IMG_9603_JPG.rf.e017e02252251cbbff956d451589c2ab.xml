@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_9603_JPG.rf.e017e02252251cbbff956d451589c2ab.jpg</filename>
+	<path>IMG_9603_JPG.rf.e017e02252251cbbff956d451589c2ab.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Colored Glass Bottles</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>249</xmin>
+			<xmax>409</xmax>
+			<ymin>82</ymin>
+			<ymax>427</ymax>
+		</bndbox>
+	</object>
+</annotation>

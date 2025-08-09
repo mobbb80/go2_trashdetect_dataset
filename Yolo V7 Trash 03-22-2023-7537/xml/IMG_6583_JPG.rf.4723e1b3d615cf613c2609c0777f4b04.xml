@@ -1,0 +1,27 @@
+<annotation>
+	<folder />
+	<filename>IMG_6583_JPG.rf.4723e1b3d615cf613c2609c0777f4b04.jpg</filename>
+	<path>IMG_6583_JPG.rf.4723e1b3d615cf613c2609c0777f4b04.jpg</path>
+	<source>
+		<database>roboflow.ai</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>PaperBag</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>202</xmin>
+			<xmax>359</xmax>
+			<ymin>138</ymin>
+			<ymax>300</ymax>
+		</bndbox>
+	</object>
+</annotation>
